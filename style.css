@@ -1,0 +1,357 @@
+/* 
+    Archivo: estilos.css
+    Autor: Borja Agüera García
+    Proyecto: Hospital de Alta Resolución de Roquetas de Mar
+    Módulo: DAM - LMSGI
+    Fecha: 2025-2026
+*/
+
+/* RESET BÁSICO */
+/* Elimina márgenes y paddings predeterminados y unifica box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* TIPOGRAFÍA Y FONDO GENERAL */
+/* Fuente principal, tamaño de letra, color de texto y fondo de la página */
+html, body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #ffffff;
+    background-color: rgb(8, 183, 180);
+}
+
+/* SECCIONES GENERALES */
+/* Padding y color base para todas las secciones */
+.seccion-general {
+    background-color: rgb(8, 183, 180);
+    padding: 40px 50px;
+    
+}
+/* HEADER Y FOOTER */
+/* Color de fondo y centrado de textos */
+.header, .footer {
+    background-color: #022a3d;
+    text-align: center;    
+}
+
+.header {
+    padding: 50px;  
+}
+
+/* ENCABEZADO Y LOGO */
+/* Flexbox para alinear logo y título; estilo del logo */
+.encabezado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    min-height: 150px;
+    margin-bottom: 50px; 
+}
+
+.logo {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+
+    display: block;
+
+    border-radius: 35px;
+    border: 2px solid #333;
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.8);    
+}
+
+/* TÍTULOS */
+/* Estilo del título principal y títulos secundarios */
+.titulo {
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+ 
+    color: rgb(8, 183, 180);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 1); 
+    
+}
+
+.titulo2 {
+    font-size: 35px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+    padding-left: 50px;
+    padding-bottom: 20px;
+
+    color: #022a3d;
+    text-shadow: 3px 3px 10px #ffffff
+}
+
+/* MENÚ DE NAVEGACIÓN */
+/* Lista horizontal, estilo de botones y efecto hover */
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;  
+
+    list-style: none;
+}
+
+.menu-link {
+    display:inline-block;
+    width: 130px;
+    text-align: center;
+
+    font-weight: bold;
+    text-decoration: none;
+
+    color: #ffffff;
+    background-color: rgb(8, 183, 180);
+
+    border-radius: 15px;
+    border: 2px solid #ffffff;
+    box-shadow: 1px 1px 5px rgba(255, 255, 255, 0.8);
+    
+    padding: 1px 20px;
+    
+    transition: background-color 0.3s ease, border-color 0.5s ease;     
+}
+
+.menu-link:hover {
+    background-color: #022a3d;
+    border: 2px solid rgb(8, 183, 180);
+    box-shadow: none;
+    
+}
+
+/* SECCIÓN INICIO */
+/* Bordes, padding, banner y estilo de párrafos y lista */
+.inicio {
+    border-top: 1px solid #ffffff;
+    padding-top: 40px;  
+    
+}
+
+.inicio .banner-img{
+    display: block;
+    width: calc(100% + 100px);
+    margin: 30px -50px;
+    height: auto;  
+    border-radius: 2px;
+    border: 1px solid #036798;
+    box-shadow: 3px 6px 15px rgba(0, 0, 0, 0.8);
+}
+
+.inicio p {
+    font-size: 17px;
+    padding: 20px 0px;
+    text-align: justify;
+    text-indent: 30px;
+}
+
+.inicio ul {
+    font-weight: bold;
+    padding: 20px 0px;
+    list-style:square;
+}
+
+/* SECCIÓN SERVICIOS */
+/* Grid para la galería de servicios y efectos de imagen */
+.servicios .galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 40px;
+    margin-top: 20px;
+    min-width: 400px;
+     
+}
+
+.servicio {               
+    text-align: center;
+    margin: 0; /* Para eliminar márgenes predeterminados del figure */
+}
+
+.servicio-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 30px;   
+    transition: transform 0.3s, filter 0.3s;
+    filter: grayscale(100%); /* Inicialmente en blanco y negro */
+    
+}
+
+.servicio-img:hover {           
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+.servicio figcaption {
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* SECCIÓN HORARIO */
+/* Estilo de tabla, bordes, sombras y colores */
+.tabla-horario {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-horario caption{
+    font-size: 20px;
+    color: #022a3d;
+    text-shadow: 1px 1px 12px;
+    margin-bottom: 10px;
+}
+
+.tabla-horario th,
+.tabla-horario td {
+    padding: 10px;
+    text-align: justify;
+    border: 1px dashed #022a3d28;
+    
+}
+
+.tabla-horario th {
+    background-color: #022a3dda;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.tabla-horario tr {
+    background-color: #0b3a6817;
+}
+
+/* SECCIÓN CONTACTO */
+/* Contenedor de formulario, inputs, botones y fieldsets */
+.formulario-contacto {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #022a3dda;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.8);
+}
+
+.formulario-contacto label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-text,
+.input-textarea,
+.input-select {
+    width: 100%;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+
+    font-size: 16px;
+    
+    border-radius: 20px;
+    border: 2px solid #08b7b4;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8);
+}
+
+.input-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.input-enviar{
+    display: block;
+    margin: 0 auto;
+
+    padding: 12px 25px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    color: #022a3d;
+    background-color: #08b7b4;
+
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+
+    transition: background-color 0.3s, transform 0.4s;
+}
+
+.input-enviar:hover {
+    background-color: #ffffff;
+    transform: scale(1.1);
+}
+
+.input-checkbox,
+.input-radio {
+    width: 30px;
+    box-shadow: none;
+}
+
+.fieldset-general,
+.fieldset-preferencias {
+    border: 2px solid #022a3d;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.formulario-contacto legend {
+    padding: 0 10px;
+    font-weight: bold;
+    background-color: #022a3d;
+    border-radius: 20px;
+    border: 1px solid #08b7b4;
+    box-shadow: 2px 2px 2px #08b7b4;
+}
+
+/* FOOTER (pie de página) */
+/* Estilo de secciones, listas y validaciones*/
+.footer {
+    border-top: 1px solid #ffffff;
+    box-shadow: 1px 2px 30px #ffffff;
+}
+
+.seccion-footer{
+    background-color: #022a3d;
+    padding: 10px 50px;  
+}    
+
+.footer h3 {
+    font-size: 16px;
+    padding-top: 10px;
+}
+
+.footer h4, address {
+    font-size: 13px;
+}
+
+.ul-footer {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+    list-style: none;
+    
+    background-color: #08b7b4;
+}
+
+.footer-img{
+    width: 30px;
+    margin-top: 10px;
+    transition: transform 0.3s;
+}
+
+.footer-img:hover {
+    transform: scale(1.3);
+}
+
+

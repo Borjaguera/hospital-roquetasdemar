@@ -1,0 +1,254 @@
+<!-- 
+    Autor: Borja Agüera García
+    Proyecto: Hospital de Alta Resolución de Roquetas de Mar
+    Módulo: DAM - LMSGI
+    Fecha: 2025-2026
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <!-- Codificación UTF-8 y diseño responsive -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- METADATOS Y SEO -->
+        <title>Hospital de Alta Resolución (HAR)</title>
+        <meta name="description" content="Hospital de Alta Resolución (HAR) ofrece atención médica, urgencias 24 horas y múltiles servicios">
+        <meta name="author" content="Borja">
+        <meta name="keywords" content="hospital, pediatría, cirujía, urgencias">  
+        <!-- ESTILOS -->
+        <link rel="stylesheet" href="style.css">    
+    </head>
+
+    <body>
+        <!-- CABECERA -->
+        <!-- Contiene logo del hospital y menú de navegación principal -->
+        <header class="header">
+            <div class="encabezado">
+                <img class="logo" src="img/logo-hospital.png" alt="Hospital de Alta Resolución de Roquetas de Mar.">
+                <h1 class="titulo">Hospital de Alta Resolución de Roquetas de Mar</h1>
+            </div>
+            <!-- MENÚ DE NAVEGACIÓN -->
+            <nav class="menu">
+                <ul>
+                    <li><a href="#inicio" class="menu-link">Inicio</a></li>
+                    <li><a href="#servicios" class="menu-link">Servicios</a></li>
+                    <li><a href="#horario" class="menu-link">Horario</a></li>
+                    <li><a href="#contacto" class="menu-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+            <!-- SECCIÓN INICIO -->
+            <!-- Presentación general del hospital, valores y lista de servicios principales -->
+            <section id="inicio" class="seccion-general inicio">
+                <h2 class="titulo2">Inicio</h2>
+                <img src="img/banner.gif" alt="Servicios de calidad para tu salud." class="banner-img">
+                <p><strong>Hospital de Alta Resolución de Roquetas de Mar</strong> es un centro sanitario moderno orientado a ofrecer una atención 
+                    médica eficiente y de calidad a la población. Cuenta con un equipo de profesionales altamente cualificados y con experiencia en 
+                    distintas especialidades, comprometidos en brindar un trato cercano y personalizado.</p>
+                <p>El hospital dispone de instalaciones modernas equipadas con tecnología avanzada, lo que permite realizar diagnósticos precisos y 
+                    tratamientos adecuados para cada paciente. Además, ofrece servicios que incluyen consultas externas, atención especializada, 
+                    pruebas diagnósticas y seguimiento continuo de los pacientes.</p>
+                <p>Gracias a la combinación de profesionalidad, instalaciones de última generación y un enfoque centrado en el paciente, el hospital 
+                    garantiza una atención segura, eficaz y adaptada a las necesidades de la comunidad de Roquetas de Mar y alrededores.</p>
+                <ul class="inicio-lista">
+                    <li>Atención primaria</li>
+                    <li>Pediatría</li>
+                    <li>Urgencias</li>
+                    <li>Cirugía</li>
+                </ul>
+            </section>
+
+            <!-- SECCIÓN SERVICIOS -->
+            <!-- Galería de imágenes con los diferentes servicios que ofrece el hospital -->
+            <section id="servicios" class="seccion-general servicios">
+                <h2 class="titulo2">Servicios</h2>
+                <div class="galeria">
+                    <figure class="servicio">
+                        <img src="img/atencion-primaria.jpg" alt="Atencion primaria" class="servicio-img">
+                        <figcaption>Atención primaria</figcaption>
+                    </figure>
+                    <figure class="servicio">
+                        <img src="img/pediatria.jpg" alt="Pediatría" class="servicio-img">
+                        <figcaption>Pediatría</figcaption>
+                    </figure>
+                    <figure class="servicio">
+                        <img src="img/urgencias.jpg" alt="Urgencias" class="servicio-img">
+                        <figcaption>Urgencias</figcaption>
+                    </figure>
+                    <figure class="servicio">
+                        <img src="img/cirugia.jpg" alt="Cirugía" class="servicio-img">
+                        <figcaption>Cirugía</figcaption>   
+                    </figure>
+                </div>
+            </section>
+
+            <!-- SECCIÓN HORARIO -->
+            <!-- Tabla con los horarios de atención de cada servicio del hospital -->
+            <section id="horario" class="seccion-general horario">
+                <h2 class="titulo2">Horario</h2>
+                <table class="tabla-horario">
+                    <caption><strong>Servicios del Hospital de Alta Resolución de Roquetas de Mar</strong></caption>
+                    <thead>
+                        <tr>
+                            <th>Servicio</th>
+                            <th>Descripción</th>
+                            <th>Horarios</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Atención primaria</td>
+                            <td>Consultas generales para adultos</td>
+                            <td rowspan="2">Lun-Vie 08:00-15:00</td>
+                        </tr>
+                        <tr>
+                            <td>Consultas generales para niños</td>
+                        </tr>
+                        <tr>
+                            <td>Urgencias</td>
+                            <td colspan="2">Atención inmediata 24 horas</td>
+                        </tr>
+                        <tr>
+                            <td>Cirugía</td>
+                            <td>Intervenciones quirúrgicas</td>
+                            <td>Según programación</td>
+                        </tr>
+                        <tr>
+                            <td>Pediatría</td>
+                            <td>Atención especializada para niños</td>
+                            <td>Lun-Vie 09:00-14:00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Los horarios pueden variar según temporada. <strong>Servicio de urgencias 24h</strong> </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            
+            <!-- SECCIÓN CONTACTO -->
+            <!-- Formulario para que los usuarios envíen consultas o soliciten citas -->
+            <section id="contacto" class="seccion-general contacto">
+                <h2 class="titulo2">Contacto</h2>
+                <form class="formulario-contacto" action="#" method="POST">
+                    <fieldset class="fieldset-general">
+                        <legend>Formulario de contacto</legend>
+
+                        <label for="nombre">Nombre y Apellidos:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre y Apellidos" class="input-text">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@mail.com" class="input-text">
+                        
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 697823902" class="input-text">
+
+                        <label for="servicio">Motivo de la consulta:</label>
+                        <select id="servicio" name="servicio" class="input-select">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="atencion_primaria">Atención primaria</option>
+                            <option value="urgencias">Urgencias</option>
+                            <option value="cirugia">Cirugía</option>
+                            <option value="pediatria">Pediatría</option>
+                        </select>
+
+                        <label for="comentario">Comentario:</label>
+                        <textarea id="comentario" name="comentario" rows="3" placeholder="Escribe tu consulta aquí..." class="input-textarea"></textarea>
+
+                        <fieldset class="fieldset-preferencias">
+                            <legend>Preferencias de contacto:</legend> 
+                            <label for="contacto-email">Email</label>
+                            <input type="radio" name="contacto" id="contacto-email" value="email" class="input-radio">
+
+                            <label for="contacto-telefono">Teléfono</label>
+                            <input type="radio" name="contacto" id="contacto-telefono" value="telefono" class="input-radio">
+                        </fieldset>
+
+                        <label for="fecha">Fecha y hora de la cita:</label>
+                        <input type="datetime-local" name="fecha" id="fecha" class="input-text">
+
+                        <fieldset class="fieldset-preferencias">
+                            <legend>Preferencias:</legend>
+                            <label>
+                                Aceptar politica de privacidad
+                                <input type="checkbox" name="politica" class="input-checkbox">
+                            </label>
+
+                            <label>
+                                Aceptar recibir noticias y promociones
+                                <input type="checkbox" name="recibir" class="input-checkbox">
+                            </label>                            
+                        </fieldset>
+                        <input type="submit" value="Enviar" class="input-enviar">         
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <!-- Contiene información de contacto, dirección, autoría y enlaces de validación-->
+        <footer class="footer">      
+            <section class="seccion-footer">
+                <h3>Hospital de Alta Resolución de Roquetas de Mar</h3>
+            </section>
+
+            <section class="seccion-footer">
+                <h4>Dirección:</h4>
+                <address>
+                    Avenida de la Libertad, 7 <br>
+                    Roquetas de Mar 11350, Almería. <br>
+                </address>
+                <h4>Contacto:</h4>
+                <address>
+                    Teléfono: 956171663 <br>
+                    Email: Har@hotmail.com <br>
+                </address>
+            </section>
+
+            <section class="seccion-footer">
+                <h4>Autoría:</h4>
+                <address> 
+                    <small>
+                        Autor: Borja Agüera García <br>
+                        Módulo: Desarrollo de Aplicaciones Multiplataforma, DAM - LMSGI<br>
+                        Año: 2025-2026
+                    </small>
+                </address>
+            </section>
+
+            <hr>
+            <!-- Enlaces de validación-->
+            <nav class="nav-footer">
+                <ul class="ul-footer">
+                    <li>
+                        <a href="feed/rss.xml" target="_blank">      
+                            <img  src="img/rss.png" alt="Canal RSS" class="footer-img">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="img/validacion-rss.png" target="_blank">      
+                            <img src="img/w3c.png" alt="Validación RSS" class="footer-img">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="img/validacion-html.png" target="_blank">      
+                            <img src="img/html.png" alt="Validación HTML" class="footer-img">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="img/validacion-css.png" target="_blank">      
+                            <img src="img/css.png" alt="Validación CSS" class="footer-img">
+                        </a>
+                    </li>
+                </ul>
+            </nav>  
+        </footer>
+        
+    </body>
+    <script src="script.js"></script>
+</html>

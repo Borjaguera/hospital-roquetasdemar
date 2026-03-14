@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <!-- Enlace al feed (inventado): -->
+    <atom:link href="https://www.hospitalroquetasdemar.es/rss.xml" rel="self" type="application/rss+xml" />
+    
+    <!-- Información principal del canal: -->
+    <title>Hospital de Roquetas de Mar</title>
+    <link>https://www.hospitalroquetasdemar.es</link>
+    <description>Noticias y novedades del Hospital de Roquetas de Mar</description>
+
+    <!-- Elementos del canal -->
+    <language>es</language>
+    <managingEditor>Borjaguera@gmail.com (Borja Agüera)</managingEditor>
+    <pubDate>Mon, 15 Dec 2025 10:00:00 GMT</pubDate>
+
+    <!-- Categorías del canal -->
+    <category>Divulgación</category>
+    <category>Ciencia y tecnología</category>
+    <category>Novedades</category>
+
+    <!-- Primera entrada (noticia inventada)-->
+    <item>
+      <title>Inauguración del nuevo Hospital de Roquetas de Mar</title>
+      <link>https://www.hospitalroquetas.es/noticias/apertura-hospital</link>
+      <guid>https://www.hospitalroquetas.es/noticias/apertura-hospital</guid>
+      <description>
+        El Hospital de Roquetas de Mar abre oficialmente sus puertas para ofrecer
+        una atención sanitaria moderna y de calidad. 
+        El hospital dispone de instalaciones modernas equipadas con tecnología 
+        avanzada, lo que permite realizar diagnósticos precisos y tratamientos 
+        adecuados para cada paciente. Además, ofrece servicios que incluyen consultas
+        externas, atención especializada, pruebas diagnósticas y seguimiento 
+        continuo de los pacientes.
+        Gracias a la combinación de profesionalidad, instalaciones de última generación 
+        y un enfoque centrado en el paciente, el hospital garantiza una atención 
+        segura, eficaz y adaptada a las necesidades de la comunidad de Roquetas 
+        de Mar y alrededores.
+      </description>
+      <category>Novedades</category>
+      <pubDate>Mon, 15 Dec 2025 09:00:00 GMT</pubDate>
+    </item>
+
+    <!-- Segunda entrada -->
+    <item>
+      <title>III Encuentro de Neurocirugía en el Hospital Universitario Torrecárdenas</title>
+      <link>https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/todas-noticia/el-hospital-universitario-torrecardenas-celebra-el-iii-encuentro-sobre-neurocirugia-centrado-en-la</link>
+      <guid>https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/todas-noticia/el-hospital-universitario-torrecardenas-celebra-el-iii-encuentro-sobre-neurocirugia-centrado-en-la</guid>
+      <description>
+        El Hospital Universitario Torrecárdenas ha celebrado el III Encuentro de Neurocirugía centrado en la patología raquídea.
+        La jornada multidisciplinar contó con la participación de profesionales de Urgencias, Anestesiología, Rehabilitación y Neurocirugía,
+        destacando la importancia de la coordinación entre unidades para ofrecer la mejor atención a los pacientes.
+        Autoridades locales y sanitarias subrayaron la relevancia de la formación continua y la innovación en la asistencia sanitaria.
+      </description>
+      <category>Ciencia y tecnología</category>
+      <pubDate>Fri, 31 Oct 2025 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
